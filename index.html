@@ -370,25 +370,64 @@ details.cfg-acc[open]>summary .chev{transform:rotate(180deg);color:var(--accent)
 <!-- ========== تب ۴: راهنما ========== -->
 <div class="tp" id="tp-guide">
   <div class="card gd">
-    <h2>📖 راهنمای سریع GOLIX</h2>
-    <p><b>GOLIX</b> نسخهٔ شخصی و تخصصی بورس ایران است که منطق چندلایه و فیلترهای ضدتلهٔ GOLBIT را با قواعد واقعی TSETMC، تابلوخوانی ۵ سطری و کارگزاری <b>IBTrader</b> ترکیب می‌کند.</p>
-    <h3>۱. دو موتور مجزا + پیشنهاد طلایی</h3>
+    <h2>📖 دفترچه راهنمای کامل و سادهٔ GOLIX (نسخه ۱.۲)</h2>
+    <p>اگر هیچ تخصصی در تحلیل بورس ایران نداری، این دفترچه دقیقاً برای تو نوشته شده است. هدف <b>GOLIX</b> این است که پیچیدگی‌های تابلو و نمودار را خودش بررسی کند و فقط وقتی شرایط واقعاً قوی بود، به زبان ساده بگوید <b>چی، روی چه قیمتی، چقدر بخری و کی بفروشی</b>.</p>
+
+    <h3>۱. واقعیت بورس ایران و رانت (چرا GOLIX متفاوت کار می‌کند؟)</h3>
+    <p>در بورس ایران خیلی وقت‌ها خبر و رانت زودتر از تحلیل‌های کتابی قیمت را تکان می‌دهد. هیچ برنامه‌ای در دنیا نمی‌تواند آینده را ۱۰۰٪ قطعی پیش‌بینی کند؛ اما یک قانون واقعی وجود دارد: <b>پول بزرگ (پول هوشمند و رانتی) نمی‌تواند بی‌صدا وارد شود</b>. قبل از اینکه خبر پخش شود، ردپایش در <b>سرانه خریدار، قدرت خریدار حقیقی، حجم مشکوک و شکاف قیمت پایانی</b> دیده می‌شود. GOLIX دقیقاً همین ردپاها را شکار می‌کند و جلوی خرید در سقف و تله‌ها را می‌گیرد.</p>
+
+    <h3>۲. شروع سریع در ۴ قدم (فقط یک‌بار تنظیم کن)</h3>
     <ul>
-      <li><b>⚡ شکار لحظه‌ای تابلوخوانی (۹:۰۰ تا ۱۲:۳۰):</b> تمرکز روی رنج مثبت، شتاب ورود پول حقیقی در تیک‌های اخیر، سرانه خرید واقعی (≥ ۲۵ م.ت)، شکاف مثبت آخرین به پایانی و سنگینی ۵ سطر تقاضا.</li>
-      <li><b>🧠 اسکنر سوئینگ چندلایه (۱ تا ۵ روز):</b> ترکیب ۶ لایه مستقل (ساختار پیوت و EMA20/50، مومنتوم RSI/MACD، حجم تعدیل‌شده نسبت به میانگین ماهانه، پول هوشمند، تابلوخوانی و عمق سفارش) به همراه <b>گیت ضدواگرایی سقف</b> تا در سقف RSI وارد تله نشوی.</li>
-      <li><b>🌟 پیشنهاد طلایی:</b> زمانی که هر دو موتور هم‌زمان یک نماد را تایید کنند و هیچ قفل ریسکی فعال نباشد.</li>
+      <li><b>قدم ۱ (تنظیم سرمایه):</b> برو تب «تنظیمات» ← منوی «سرمایه، کارمزد و فیلتر امتیاز». سرمایه کل خودت (به میلیون تومان) و درصد ریسک هر معامله (پیشنهاد امن: <b>۱٪</b>) را وارد کن تا برنامه حجم دقیق خریدت را خودش حساب کند.</li>
+      <li><b>قدم ۲ (انتخاب نمادها تا شلوغ نشود):</b> در تب «تنظیمات» ← «حالت اسکن و انتخاب سهام»، حالت <b>«⚡ اهرم و طلا + دیده‌بان من»</b> را انتخاب کن. در این حالت همه صندوق‌های اهرمی و طلا رصد می‌شوند و از سهام عادی فقط همان‌هایی که خودت تیک می‌زنی (مثلاً ۱۰ تا ۲۰ سهم پرارزش).</li>
+      <li><b>قدم ۳ (روشن بودن صدا):</b> مطمئن شو در منوی «صدا و مرکز هشدارها» صدا روشن است و یک‌بار روی صفحه کلیک کن تا مرورگر اجازه پخش صدا بدهد. دیگر هیچ کادر مزاحمی جلوی صفحه نمی‌آید؛ فقط <b>صدا پخش می‌شود</b> و جزئیاتش می‌رود داخل <b>آیکون زنگولهٔ بالا (🔔)</b>.</li>
+      <li><b>قدم ۴ (دکمهٔ جادویی «✅ خریدم»):</b> هر وقت یک سیگنال را در کارگزاری خریدی، روی کارت همان سیگنال دکمهٔ <b>«✅ خریدم (پایش خروج)»</b> را بزن. از آن لحظه GOLIX معاملهٔ تو را زیر نظر می‌گیرد و به‌محض رسیدن به حد سود (TP1)، حد ضرر (SL) یا خروج پول هوشمند، با صدا خبرت می‌کند.</li>
     </ul>
-    <h3>۲. کارمزد واقعی و تفکیک دارایی‌ها</h3>
+
+    <h3>۳. کدام موتور به درد چه کاری می‌خورد؟</h3>
     <ul>
-      <li><b>سهام عادی:</b> کارمزد رفت‌وبرگشت <b>۱٫۲۵٪</b> (شامل ۰٫۵٪ مالیات فروش) و بررسی پر شدن حجم مبنا در محاسبه RR خالص لحاظ می‌شود.</li>
-      <li><b>صندوق‌های اهرمی و طلا:</b> کارمزد رفت‌وبرگشت <b>۰٫۲۴٪</b> (معاف از مالیات فروش) و بدون محدودیت حجم مبنا محاسبه می‌شوند.</li>
+      <li><b>🌟 پیشنهاد طلایی (بهترین و کم‌ریسک‌ترین):</b> یعنی هر دو موتور لحظه‌ای و سوئینگ روی یک نماد هم‌زمان نظر مثبت دارند. کم پیش می‌آید ولی بالاترین درجه اطمینان را دارد.</li>
+      <li><b>⚡ موتور نوسان‌گیری لحظه‌ای (مخصوص صندوق‌های اهرمی و طلا):</b> برای سودهای سریعِ همان روز یا ۱ روزه. چرا صندوق‌ها برای نوسان روزانه بهترند؟ چون کارمزد رفت‌وبرگشت صندوق‌های اهرمی (اهرم، شتاب، موج، توان، نارنج، بیدار، جهش) و طلا (عیار، طلا، کهربا، لوتوس، گوهر) فقط <b>۰٫۲۴٪</b> و دامنه نوسانشان بازتر است؛ اما کارمزد سهام عادی <b>۱٫۲۵٪</b> است که نصف سود روزانه را می‌خورد. در کارت این موتور دقیقاً قیمت خرید، قیمت فروش (TP1/TP2)، حد ضرر و ساعت پیشنهادی خروج نوشته شده است.</li>
+      <li><b>🧠 موتور شکار مثبت فردا و سوئینگ (۱ تا ۵ روزه):</b> این موتور ۶ لایه (روند، پول هوشمند، حجم مشکوک صعودی، مومنتوم، تابلو و ۵ سطر سفارش) را می‌سنجد و با شاخص <b>«مثبت فردا ٪»</b> نشان می‌دهد کدام نماد بیشترین شانس را دارد که فردا هم مثبت باز شود و چند روز حرکت کند. همچنین بر اساس دامنه نوسان همان نماد، تخمین می‌زند حدود چند روز کاری تا رسیدن به قیمت فروش زمان می‌برد.</li>
+      <li><b>🚨 رادار خروج و فشار فروش:</b> هر وقت در نمادهای دیده‌بان تو پول هوشمند شروع به فرار کرد، هشدار قرمز و صدای اخطار می‌دهد تا سودت نپرد.</li>
     </ul>
-    <h3>۳. انتقال سریع به کارگزاری IBTrader</h3>
-    <p>با کلیک روی دکمه سبز <b>📈 IBTrader</b> روی هر سیگنال، نام دقیق نماد در کلیپ‌بورد کپی می‌شود و تب کارگزاری باز می‌شود؛ کافی است در کادر جستجوی IBTrader کلید <b>Ctrl + V</b> را بزنی.</p>
+
+    <h3>۴. ساعات طلایی بورس ایران (کی پای سیستم باشی؟)</h3>
+    <ul>
+      <li><b>۰۹:۰۰ تا ۰۹:۲۵ (شروع پرهیجان):</b> بازار تازه باز شده و هیجان خرید و فروش بالاست؛ معمولاً صبر کردن تا ۰۹:۲۰ جلوی تلهٔ اول صبح را می‌گیرد.</li>
+      <li><b>۰۹:۲۵ تا ۱۱:۳۰ (بهترین زمان شکار نوسان لحظه‌ای):</b> روند واقعی روز شکل گرفته، پول هوشمند خودش را نشان داده و هنوز تا بسته شدن بازار زمان کافی هست.</li>
+      <li><b>۱۱:۳۰ تا ۱۲:۲۵ (بهترین زمان شکار «مثبت فردا»):</b> اگر سهمی در یک ساعت آخر با سرانه بالا و شکاف مثبت پایانی خریداری شود، شانس مثبت باز شدنش در فردا خیلی بالاتر است. برای نوسانِ روزانهٔ صندوق اهرمی، معمولاً بهتر است قبل از ۱۲:۱۵ سودت را ببندی.</li>
+      <li><b>۱۲:۳۰ تا ۱۷:۰۰ (صندوق‌های طلا):</b> بعد از بسته شدن سهام، معاملات صندوق‌های طلا ادامه دارد و بر اساس قیمت دلار و انس جهانی حرکت می‌کنند.</li>
+    </ul>
+
+    <h3>۵. معنی سادهٔ اصطلاحات داخل برنامه (بدون زبان پیچیده)</h3>
+    <ul>
+      <li><b>قدرت خریدار حقیقی:</b> نسبت میانگین پول هر خریدار به هر فروشنده. بالای <b>۱٫۵</b> یعنی پول‌های درشت دارند می‌خرند و خرده‌پاها می‌فروشند (عالی). زیر <b>۰٫۸</b> یعنی پول درشت دارد خارج می‌شود (خطر).</li>
+      <li><b>سرانه خریدار (م.ت):</b> هر نفر به‌طور میانگین چند میلیون تومان خریده. بالای <b>۳۵–۴۰ میلیون تومان</b> یعنی خریدارها جدی و پرپول‌اند.</li>
+      <li><b>شکاف آخرین به پایانی:</b> در بورس ایران، قیمت شروع فردا بر اساس «قیمت پایانی» امروز تعیین می‌شود. وقتی «آخرین معامله» بیشتر از ۱٪ بالاتر از «پایانی» باشد، یعنی تقاضا در انتهای بازار داغ بوده و شانس مثبت فردا بالاست.</li>
+      <li><b>حجم مشکوک (مثلاً ۲٫۵×):</b> یعنی حجم معاملات امروز ۲٫۵ برابر میانگین ۲۰ روز گذشته است. اگر روی کندل سبز و مثبت باشد، نشانهٔ ورود خبر یا پول هوشمند است.</li>
+      <li><b>ورود / حداکثر ورود:</b> اگر قیمت از «حداکثر ورود» بالاتر رفته بود، دیر شده؛ دنبالش ندو و منتظر فرصت بعدی بمان.</li>
+      <li><b>TP1 و TP2 (قیمت فروش / حد سود):</b> TP1 هدف اول و مطمئن‌تر است (می‌توانی نصف یا کل معامله را اینجا بفروشی). TP2 هدف دوم برای وقتی است که بازار خیلی قوی است. درصد کنارش <b>سود خالص پس از کسر کارمزد</b> است.</li>
+      <li><b>SL (حد ضرر — مهم‌ترین عدد صفحه):</b> قیمتی که اگر سهم به آن رسید یعنی تحلیل ما اشتباه بوده و باید بدون تعصب بفروشی تا ضررت کوچک بماند و هرگز قفلِ ضرر سنگین نشوی.</li>
+      <li><b>RR خالص:</b> نسبت سود احتمالی به ضرر احتمالی بعد از کسر کارمزد. مثلاً RR برابر <b>۲</b> یعنی اگر ببری ۲ برابر مقداری که ریسک کرده‌ای سود می‌کنی.</li>
+      <li><b>حجم مبنا:</b> در سهام عادی اگر حجم مبنا پر نشود، قیمت پایانی کامل مثبت نمی‌شود (صندوق‌های اهرمی و طلا حجم مبنا ندارند).</li>
+    </ul>
+
+    <h3>۶. خرید سریع در کارگزاری IBTrader و ۴ قانون طلایی</h3>
+    <ul>
+      <li>روی دکمهٔ سبز <b>📈 IBTrader</b> روی هر سیگنال بزن ← اسم نماد خودکار کپی می‌شود و کارگزاری باز می‌شود ← فقط در کادر جستجوی کارگزاری <b>Ctrl + V</b> بزن و معامله کن.</li>
+      <li><b>قانون ۱:</b> وقتی کارت سیگنال نوشته <b>«⚠ الان نخر — رد شده در...»</b> یعنی هنوز یکی از فیلترهای ایمنی پاس نشده؛ فقط وقتی بخر که برچسب سبز «سیگنال فعال» روشن است.</li>
+      <li><b>قانون ۲:</b> هیچ‌وقت کل پولت را در یک نماد نریز؛ حداکثر ۳ معاملهٔ هم‌زمان باز داشته باش (برنامه خودش روی ۳ معامله یا ۳ ضرر پیاپی قفل ایمنی می‌گذارد تا از ضرر هیجانی جلوگیری کند).</li>
+      <li><b>قانون ۳:</b> برای سهام عادی، نوسانِ چندساعته به خاطر کارمزد ۱٫۲۵٪ به‌صرفه نیست؛ نوسان سریع را روی <b>صندوق‌های اهرمی و طلا</b> بزن و سهام عادی را با موتور <b>سوئینگ (چندروزه)</b> معامله کن.</li>
+      <li><b>قانون ۴:</b> بدون حد ضرر (SL) وارد هیچ معامله‌ای نشو و بعد از هر خرید، دکمهٔ <b>«✅ خریدم (پایش خروج)»</b> را بزن تا برنامه مراقب خروجت باشد.</li>
+    </ul>
   </div>
 </div>
 
 <footer>
+  <b>GOLIX v1.2</b> · داده: TSETMC + نوبیتکس/TGJU | کارگزاری متصل: IBTrader<br>
+  این سیستم یک دستیار تحلیلی هوشمند است و تضمین قطعی سود ندارد؛ همیشه با حد ضرر (SL) و حجم مدیریت‌شده معامله کن.
+</footer>
   <b>GOLIX v1.0</b> · داده: TSETMC + نوبیتکس/TGJU | کارگزاری متصل: IBTrader<br>
   این سیستم یک دستیار تحلیلی شخصی است و تضمین سود ندارد؛ همیشه با حد ضرر و حجم مدیریت‌شده معامله کن.
 </footer>
@@ -792,45 +831,75 @@ function riskState(){
   return{openCnt:open.length,todayR,streak,locked:reasons.length>0,reasons};
 }
 
-/* ---------- موتور دوقلوی GOLIX: ۱) تابلوخوانی لحظه‌ای + ۲) سوئینگ چندلایه ---------- */
+/* ---------- موتور دوقلوی GOLIX v1.2: ۱) نوسان‌گیری لحظه‌ای + ۲) شکار مثبت فردا و سوئینگ ---------- */
 function analyze(S,rk){
   const F=flow(S),D=tickDelta(S),ms=marketState(),H=histFor(S);
   const TG=[],SG=[],EG=[],reasons=[],warns=[];
   const gate=(a,name,ok,val)=>a.push({name,ok,val});
+  const feePct=feePctOf(S),fee=S.last*(feePct/100);
 
-  // ===== موتور ۱: شکار لحظه‌ای تابلوخوانی (Tape / Intraday) =====
+  // ===== موتور ۱: شکار لحظه‌ای صندوق‌های اهرمی، طلا و نوسان سریع =====
   const minV=CFG.minVal*BTOMAN,perBuyM=F?F.perBuy/MTOMAN:0,perSellM=F?F.perSell/MTOMAN:0;
+  const roomCap=Math.max(0,S.maxL-S.last),roomCapPct=(roomCap/S.last)*100;
+  const minRoomPct=feePct+(S.kind==='stock'?1.15:1.35);
+  const minPow=S.kind==='stock'?1.45:1.35;
+  const minPerBuy=S.kind==='stock'?28:22;
+
   gate(TG,'نقدشوندگی روز',S.val>=minV&&S.cnt>=150,fa(S.val/BTOMAN,1)+' م.ت');
   gate(TG,'قابل خرید (قفل صف خرید نیست)',!S.buyQ&&!S.nearMax,S.buyQ?'صف خرید قفل':S.nearMax?'چسبیده به سقف':'آزاد');
+  gate(TG,'فضای سود تا سقف روز (پس از کارمزد)',roomCapPct>=minRoomPct,fa(roomCapPct,2)+'٪ (نیاز ≥'+fa(minRoomPct,1)+'٪)');
   gate(TG,'صف فروش نیست',!S.sellQ,S.sellQ?'صف فروش':'سالم');
-  gate(TG,'ورود پول و قدرت خریدار حقیقی',!!(F&&F.power>=1.35&&F.net>0&&perBuyM>=22),F?'قدرت '+fa(F.power,2)+' | سرانه '+fa(perBuyM,0)+' م.ت':'ندارد');
-  gate(TG,'برتری ۵ سطر سفارش',!S.hasBL||S.obRatio>=0.52,S.hasBL?fa(S.obRatio*100,0)+'٪ تقاضا':'—');
+  gate(TG,'ورود پول هوشمند و قدرت خریدار',!!(F&&F.power>=minPow&&F.net>0&&perBuyM>=minPerBuy),F?'قدرت '+fa(F.power,2)+' | سرانه '+fa(perBuyM,0)+' م.ت':'ندارد');
+  gate(TG,'برتری ۵ سطر سفارش',!S.hasBL||S.obRatio>=0.54,S.hasBL?fa(S.obRatio*100,0)+'٪ تقاضا':'—');
   gate(TG,'ریزش فراگیر بازار نیست',!MK.panic,MK.panic?'ریزش فراگیر':'عادی');
 
   let tFlow=0,tBook=0,tTape=0;
   if(F){
     tFlow=clamp((F.power-1)/1.1,-1,1)*.65+clamp(F.netShare/.1,-1,1)*.35;
-    if(perBuyM>=40&&F.power>=1.4){tFlow=clamp(tFlow+.2,-1,1);reasons.push('سرانه خریدار سنگین ('+fa(perBuyM,0)+' م.ت) با قدرت '+fa(F.power,2))}
-    if(perBuyM<15&&F.power>1.3)warns.push('سرانه خرید پایین ('+fa(perBuyM,0)+' م.ت)؛ احتمال هیجان خرد');
+    if(perBuyM>=40&&F.power>=1.45){tFlow=clamp(tFlow+.22,-1,1);reasons.push('ردپای پول سنگین: سرانه خریدار '+fa(perBuyM,0)+' م.ت با قدرت '+fa(F.power,2))}
+    if(perBuyM<15&&F.power>1.3)warns.push('سرانه خرید پایین ('+fa(perBuyM,0)+' م.ت)؛ بیشتر خرید خرد است');
     if(D&&D.dNet>0.35*BTOMAN){tFlow=clamp(tFlow+.22,-1,1);reasons.push('شتاب ورود پول لحظه‌ای (+'+fa(D.dNet/BTOMAN,1)+' م.ت)')}
     if(D&&D.dNet<-0.35*BTOMAN){tFlow=clamp(tFlow-.28,-1,1);warns.push('خروج سریع پول در دقایق اخیر ('+fa(D.dNet/BTOMAN,1)+' م.ت)')}
   }
   if(S.hasBL&&(S.obBuyVal+S.obSellVal)>0){
     tBook=clamp((S.obRatio-.5)*2.2,-1,1);
-    if(S.obRatio>=.64)reasons.push('برتری واضح ۵ سطر خرید ('+fa(S.obRatio*100,0)+'٪)');
-    if(S.obRatio<=.35)warns.push('سنگینی ۵ سطر فروش ('+fa((1-S.obRatio)*100,0)+'٪ عرضه)');
+    if(S.obRatio>=.64)reasons.push('سنگینی واضح ۵ سطر خرید ('+fa(S.obRatio*100,0)+'٪)');
+    if(S.obRatio<=.35)warns.push('فشار سنگین ۵ سطر فروش ('+fa((1-S.obRatio)*100,0)+'٪ عرضه)');
   }
   const posDay=(S.last-S.lo)/Math.max(1,S.hi-S.lo);
   tTape=clamp((S.gapPct/1.4)*.55+(posDay-.5)*.65,-1,1);
   if(D&&D.dPricePct>=.6){tTape=clamp(tTape+.35,-1,1);reasons.push('رنج مثبت لحظه‌ای (+'+fa(D.dPricePct,2)+'٪)')}
   if(D&&D.brokeSellQ){tTape=clamp(tTape+.4,-1,1);reasons.push('صف فروش به‌تازگی جمع شد')}
   if(D&&D.brokeBuyQ){tTape=clamp(tTape-.45,-1,1);warns.push('صف خرید عرضه شد')}
-  if(S.gapPct>=0.9)reasons.push('شکاف مثبت آخرین به پایانی ('+pct(S.gapPct)+')');
+  if(S.gapPct>=0.9)reasons.push('شکاف مثبت آخرین به پایانی ('+pct(S.gapPct)+')؛ نشانه تقاضای قوی');
   if(S.bVolRatio!=null&&S.bVolRatio<.4&&S.pct>1.2){tTape-=.2;warns.push('حجم مبنا هنوز پر نشده ('+fa(S.bVolRatio*100,0)+'٪)')}
+
+  // برنامه آماده نوسان‌گیری لحظه‌ای (مخصوصاً برای صندوق اهرمی و طلا)
+  const tEntry=S.last,tMaxEntry=Math.round(S.last*1.003);
+  const tSlPct=S.kind==='etf_lev'?0.018:S.kind==='etf_gold'?0.014:0.015;
+  let tSl=Math.round(Math.min(S.last*(1-tSlPct),Math.max(S.lo*0.997,S.last*0.975)));
+  if(tSl>=tEntry)tSl=Math.round(tEntry*(1-tSlPct));
+  const tRisk=Math.max(1,tEntry-tSl);
+  const tTp1Raw=Math.round(Math.min(S.maxL*0.996,tEntry+Math.max(tRisk*1.25,tEntry*((feePct+1.2)/100))));
+  const tTp2Raw=Math.round(Math.min(S.maxL*0.998,tEntry+Math.max(tRisk*2.1,tEntry*((feePct+2.3)/100))));
+  const tTp1=tTp1Raw>tEntry?tTp1Raw:Math.round(tEntry*1.015);
+  const tTp2=tTp2Raw>tTp1?tTp2Raw:Math.round(Math.min(S.maxL,tTp1*1.012));
+  const tNet1=((tTp1-tEntry-fee)/tEntry)*100,tNet2=((tTp2-tEntry-fee)/tEntry)*100;
+  const tRr1=(tTp1-tEntry-fee)/(tRisk+fee),tRr2=(tTp2-tEntry-fee)/(tRisk+fee);
+  const tRiskRial=CFG.capital*MTOMAN*CFG.risk/100;
+  let tShares=Math.floor(tRiskRial/(tRisk+fee));
+  const tMaxSh=Math.floor(CFG.capital*MTOMAN/tEntry);
+  if(tShares>tMaxSh)tShares=tMaxSh;
+  const tExitTime=S.kind==='etf_gold'
+    ?'تا ۱۶:۳۰ همان روز (یا به‌محض رسیدن به TP1 / هشدار خروج)'
+    :S.kind==='etf_lev'
+    ?'تا ۱۲:۱۵ همان روز (یا روی TP1 / به‌محض صدای هشدار خروج)'
+    :'سود خالص روی TP1 (به دلیل کارمزد ۱٫۲۵٪ سهام، نگهداری ۱ تا ۲ روزه به‌صرفه‌تر است)';
+  const tapePlan={entry:tEntry,maxEntry:tMaxEntry,sl:tSl,tp1:tTp1,tp2:tTp2,net1:tNet1,net2:tNet2,rr1:tRr1,rr2:tRr2,feePct,shares:tShares,cost:tShares*tEntry,exitTime:tExitTime,roomCapPct};
 
   const tapeRaw=(tFlow*.50+tTape*.30+tBook*.20);
   const tapeScore=Math.round(clamp(50+50*tapeRaw,0,100));
-  const tapeValid=TG.every(g=>g.ok)&&tapeScore>=CFG.minScore&&!rk.locked;
+  const tapeValid=TG.every(g=>g.ok)&&tapeScore>=CFG.minScore&&tNet1>=0.8&&!rk.locked;
 
   // ===== گیت‌های هشدار خروج / فروش =====
   gate(EG,'نقدشوندگی کافی',S.val>=minV*.5&&S.cnt>=80,fa(S.val/BTOMAN,1)+' م.ت');
@@ -838,18 +907,16 @@ function analyze(S,rk){
   const sellFlow=(F&&(F.power<=0.82||F.netShare<=-0.045))||S.sellQ||(S.gapPct<=-1.1&&S.pct<0);
   gate(EG,'تایید خروج پول / فشار عرضه',sellFlow,F?'قدرت '+fa(F.power,2)+' | خالص '+fa(F.net/BTOMAN,1)+' م.ت':pct(S.gapPct));
 
-  // ===== موتور ۲: اسکنر سوئینگ چندلایه (تکنیکال روزانه + تابلو + ضدواگرایی) =====
+  // ===== موتور ۲: اسکنر سوئینگ و شکار سهم‌های مستعد مثبت فردا (۱ تا ۵ روز) =====
   if(!H||H.length<35){
     gate(SG,'تاریخچه روزانه (≥۳۵ روز)',false,H?fa(H.length)+' روز':'در حال دریافت...');
-    return{S,F,H:null,tapeScore,tapeValid,swingScore:tapeScore,swingValid:false,golden:false,sellScore:100-tapeScore,sellValid:false,tabloOnly:true,TG,SG,EG,layers:[],reasons,warns,plan:null,r:null,volx:null};
+    return{S,F,H:null,tapeScore,tapeValid,tapePlan,swingScore:tapeScore,swingValid:false,golden:false,sellScore:100-tapeScore,sellValid:false,tabloOnly:true,TG,SG,EG,layers:[],reasons,warns,plan:null,r:null,volx:null,tmrScore:tapeScore};
   }
-
   const c=H.map(x=>x.c),n=c.length-1,last=S.last;
   const e9=emaArr(c,9)[n],e20Arr=emaArr(c,20),e20=e20Arr[n],e20Prev=e20Arr[Math.max(0,n-5)];
   const s50=sma(c,Math.min(50,c.length)),r=rsi(c),rPrev=rsi(c.slice(0,-1)),m=macdHist(c),A=atr(H);
   const vols=H.slice(0,-1).map(x=>x.v),av20=sma(vols,Math.min(20,vols.length))||1;
-  if(!A||!r||!e20)return{S,F,H,tapeScore,tapeValid,swingScore:50,swingValid:false,golden:false,sellScore:50,sellValid:false,tabloOnly:true,TG,SG,EG,layers:[],reasons,warns,plan:null,r:null,volx:null};
-
+  if(!A||!r||!e20)return{S,F,H,tapeScore,tapeValid,tapePlan,swingScore:50,swingValid:false,golden:false,sellScore:50,sellValid:false,tabloOnly:true,TG,SG,EG,layers:[],reasons,warns,plan:null,r:null,volx:null,tmrScore:50};
   const R20=Math.max(...H.slice(-20).map(x=>x.h)),S20=Math.min(...H.slice(-20).map(x=>x.l));
   const sup5=Math.min(...H.slice(-6,-1).map(x=>x.l));
   const distE20=(last-e20)/A,atrPct=(A/last)*100;
@@ -883,28 +950,33 @@ function analyze(S,rk){
     if(peakR!=null&&peakR>=68&&peakR-r>=6){divBad=true;warns.push('واگرایی منفی سقف (RSI '+fa(peakR,0)+'→'+fa(r,0)+')')}
   }
 
-  // لایه ۴: حجم تعدیل‌شده با ساعت بازار
+  // لایه ۴: حجم مشکوک فقط روی کندل صعودی واقعی (رفع باگ حجم منفی)
   const volx=ms.k==='open'?S.vol/ms.frac/av20:S.vol/av20;
+  const greenCandle=bar.c>=bar.o&&S.pct>=0&&S.gapPct>=-0.25;
   let lVol=0;
-  if(S.pct>=0&&S.gapPct>=-0.3){
-    lVol=volx>=1.3&&volx<=4?.9:volx>4&&volx<=7?.5:volx>7?0:volx>=.85?.2:-.55;
-    if(volx>=1.3&&volx<=5)reasons.push('حجم '+fa(volx,1)+'× میانگین ۲۰ روزه در فاز مثبت');
+  if(greenCandle){
+    lVol=volx>=1.35&&volx<=4.5?.9:volx>4.5&&volx<=7?.5:volx>7?0:volx>=.85?.2:-.55;
+    if(volx>=1.35&&volx<=5.5)reasons.push('حجم مشکوک صعودی ('+fa(volx,1)+'× میانگین ماهانه)');
   }else{
-    lVol=volx>=1.5?-.9:volx>=1?-.45:-.15;
-    if(volx>=1.5)warns.push('حجم فروش بالا ('+fa(volx,1)+'× میانگین)');
+    lVol=volx>=1.4?-.9:volx>=1?-.45:-.15;
+    if(volx>=1.4)warns.push('حجم فروش سنگین روی کندل منفی ('+fa(volx,1)+'× میانگین)');
   }
   lVol=clamp(lVol,-1,1);
+
+  // شاخص احتمال مثبت فردا (مومنتوم پایانی + پول هوشمند + بسته شدن نزدیک سقف)
+  const tmrRaw=clamp(clamp(S.gapPct/1.6,-1,1)*0.32+((posDay-0.5)*2)*0.20+clamp(tFlow,-1,1)*0.30+lVol*0.18,-1,1);
+  const tmrScore=Math.round(clamp(50+50*tmrRaw,0,100));
 
   const layers=[
     {name:'ساختار و روند (EMA20/50)',w:24,v:lStruct,txt:last>e20?'بالای EMA20':'زیر EMA20'},
     {name:'پول هوشمند و سرانه',w:24,v:clamp(tFlow,-1,1),txt:F?'قدرت '+fa(F.power,2)+' | '+fa(perBuyM,0)+' م.ت':'—'},
     {name:'مومنتوم (RSI/MACD)',w:14,v:lMom,txt:'RSI '+fa(r,0)},
-    {name:'حجم تعدیل‌شده ماهانه',w:14,v:lVol,txt:fa(volx,1)+'×'},
+    {name:'حجم مشکوک ماهانه',w:14,v:lVol,txt:fa(volx,1)+'×'},
     {name:'تابلو و رنج روز',w:14,v:clamp(tTape,-1,1),txt:'شکاف '+pct(S.gapPct)},
     {name:'پرایس اکشن و عمق ۵ سطر',w:10,v:clamp(lPa*.5+tBook*.5,-1,1),txt:S.hasBL?fa(S.obRatio*100,0)+'٪ تقاضا':'—'},
   ];
 
-  // برنامه معامله با کارمزد دقیق سهام در برابر ETF
+  // برنامه معامله سوئینگ با تخمین روزهای نگهداری بر اساس دامنه نوسان واقعی
   const entry=last,maxEntry=Math.round(last*1.004);
   let sl=last-1.25*A;
   if(sup5<last*.992&&sup5>sl*.965)sl=sup5-.12*A;
@@ -912,15 +984,17 @@ function analyze(S,rk){
   if((last-sl)/last<minSl)sl=last*(1-minSl);
   if((last-sl)/last>maxSl)sl=last*(1-maxSl);
   sl=Math.round(sl);
-
   const risk=Math.max(1,last-sl),lim=S.limPct,cap1=S.close*(1+lim),cap2=cap1*(1+lim);
   let tp1=Math.round(Math.min(last+1.6*risk,R20>last+.8*risk?R20:last+1.6*risk,cap1*1.02));
   if(tp1<=last)tp1=Math.round(last+1.3*risk);
   let tp2=Math.round(Math.min(last+2.6*risk,cap2*1.03));
   if(tp2<tp1)tp2=Math.round(tp1*1.02);
-
-  const feePct=feePctOf(S),fee=last*(feePct/100);
   const rr1=(tp1-last-fee)/(risk+fee),rr2=(tp2-last-fee)/(risk+fee);
+  const net1=((tp1-last-fee)/last)*100,net2=((tp2-last-fee)/last)*100;
+  const effDaily=Math.max(0.018,lim*0.65);
+  const d1=Math.max(1,Math.min(5,Math.ceil(((tp1/entry)-1)/effDaily)));
+  const d2=Math.max(d1+1,Math.min(7,Math.ceil(((tp2/entry)-1)/effDaily)));
+  const holdTxt=fa(d1)+' تا '+fa(d2)+' روز کاری (فروش بخش اول حدود '+fa(d1)+' روز روی TP1؛ یا زودتر با هشدار خروج)';
   const room=(R20-last);
   const riskRial=CFG.capital*MTOMAN*CFG.risk/100;
   let shares=Math.floor(riskRial/(risk+fee));
@@ -932,7 +1006,7 @@ function analyze(S,rk){
   let swingScore=Math.round(clamp(50+50*(sc/sw)-conflict*4,0,100));
   const sellScore=Math.round(clamp(100-swingScore,0,100));
 
-  // گیت‌های ایمنی اسکنر سوئینگ
+  // گیت‌های ایمنی سخت‌گیرانه اسکنر سوئینگ
   gate(SG,'نقدشوندگی و معامله کافی',S.val>=minV&&S.cnt>=150,fa(S.val/BTOMAN,1)+' م.ت');
   gate(SG,'قابل خرید (قفل صف و نزدیک سقف نیست)',!S.buyQ&&!S.nearMax&&!S.sellQ,S.buyQ?'صف خرید':S.sellQ?'صف فروش':S.nearMax?'چسبیده سقف':'آزاد');
   gate(SG,'تایید مستقل (≥ ۳ لایه هم‌جهت)',aligned>=3&&conflict<=1,fa(aligned)+' موافق / '+fa(conflict)+' مخالف');
@@ -945,11 +1019,9 @@ function analyze(S,rk){
   const swingValid=SG.every(g=>g.ok)&&swingScore>=CFG.minScore;
   const sellValid=!swingValid&&EG.every(g=>g.ok)&&sellScore>=CFG.minScore;
   const golden=swingValid&&tapeValid;
-
-  const plan={entry,maxEntry,sl,tp1,tp2,rr1,rr2,risk,riskPct:(risk/last)*100,atrPct,feePct,shares,cost:shares*last,R20,S20,sup5,e20,s50};
-  return{S,F,H,tapeScore,tapeValid,swingScore,swingValid,golden,sellScore,sellValid,tabloOnly:false,TG,SG,EG,layers,reasons,warns,plan,r,volx};
+  const plan={entry,maxEntry,sl,tp1,tp2,net1,net2,rr1,rr2,risk,riskPct:(risk/last)*100,atrPct,feePct,shares,cost:shares*last,R20,S20,sup5,e20,s50,d1,d2,holdTxt};
+  return{S,F,H,tapeScore,tapeValid,tapePlan,swingScore,swingValid,golden,sellScore,sellValid,tabloOnly:false,TG,SG,EG,layers,reasons,warns,plan,r,volx,tmrScore};
 }
-
 /* ---------- خط لوله داده ---------- */
 let busy=false,histBusy=false,sel=null,errMsg='';
 const pick=new Set((()=>{try{return JSON.parse(ls.get('gxwatch'))||[]}catch(e){return[]}})());
@@ -1144,12 +1216,24 @@ function alertNow(title,body,cls,kind,code,sym,forceBeep){
   beep(kind,forceBeep);
   try{navigator.vibrate&&navigator.vibrate([180,80,220])}catch(e){}
 }
+function buyMyTrade(r,src){
+  const p=(src==='tape'?r.tapePlan:r.plan)||r.plan||r.tapePlan;
+  if(!p)return;
+  pick.add(r.S.code);watchSave();
+  if(JR.some(e=>e.code===r.S.code&&e.status==='open')){
+    toast('ℹ '+r.S.sym+' از قبل در پایش خروج است','رسیدن به حد سود، حد ضرر یا خروج پول را با صدا خبرت می‌کنم.','gold',true);
+    return;
+  }
+  JR.push({id:Date.now(),code:r.S.code,sym:r.S.sym,kind:r.S.kind,src:src||'manual',t:Date.now(),day:tehran().ymd,entry:p.entry,sl:p.sl,tp1:p.tp1,tp2:p.tp2,feePct:p.feePct,score:src==='tape'?r.tapeScore:r.swingScore,status:'open'});
+  saveJ();renderJournal();renderRisk();renderWatchPicker();updateCfgChips();
+  toast('✅ '+r.S.sym+' وارد پایش خودکار شد','خرید: '+fa(p.entry)+' | سود: '+fa(p.tp1)+' | حد ضرر: '+fa(p.sl)+'\nبه‌محض وقت فروش، صدای هشدار پخش می‌شود.','long',true);
+}
 function fireAlert(r,k){
-  const s=r.S,p=r.plan;
-  if(k==='gold'&&p)alertNow('🌟 پیشنهاد طلایی · '+s.sym,'تابلو '+fa(r.tapeScore)+' | سوئینگ '+fa(r.swingScore)+'\nورود '+fa(p.entry)+' | SL '+fa(p.sl)+' | TP1 '+fa(p.tp1)+' | RR '+fa(p.rr2,2),'gold','gold',s.code,s.sym);
-  else if(k==='swing'&&p)alertNow('🧠 سوئینگ معتبر · '+s.sym,'امتیاز '+fa(r.swingScore)+' | ورود '+fa(p.entry)+' | SL '+fa(p.sl)+' | TP1 '+fa(p.tp1)+' | حجم '+fa(p.shares),'long','ok',s.code,s.sym);
-  else if(k==='tape')alertNow('⚡ نوسان‌گیری لحظه‌ای · '+s.sym,'امتیاز '+fa(r.tapeScore)+' | قیمت '+fa(s.last)+' ('+pct(s.pct)+') | قدرت '+fa(r.F?r.F.power:0,2),'long','ok',s.code,s.sym);
-  else if(k==='sell')alertNow('🚨 هشدار خروج · '+s.sym,'شدت فروش '+fa(r.sellScore)+' | قیمت '+fa(s.last)+' ('+pct(s.pct)+')','short','bad',s.code,s.sym);
+  const s=r.S,p=r.plan,tp=r.tapePlan;
+  if(k==='gold'&&p)alertNow('🌟 پیشنهاد طلایی · '+s.sym+' ('+kindLbl(s.kind)+')','خرید: '+fa(p.entry)+' تا '+fa(p.maxEntry)+'\nفروش: TP1 '+fa(p.tp1)+' (+'+fa(p.net1,1)+'٪ خالص) | TP2 '+fa(p.tp2)+'\nحد ضرر: '+fa(p.sl)+' | شانس مثبت فردا: '+fa(r.tmrScore)+'٪\nبازه نگهداری: '+p.holdTxt,'gold','gold',s.code,s.sym);
+  else if(k==='swing'&&p)alertNow('🧠 شکار مثبت فردا / سوئینگ · '+s.sym,'خرید: '+fa(p.entry)+' تا '+fa(p.maxEntry)+' | شانس مثبت فردا: '+fa(r.tmrScore)+'٪\nفروش: TP1 '+fa(p.tp1)+' (+'+fa(p.net1,1)+'٪) | TP2 '+fa(p.tp2)+' | حد ضرر: '+fa(p.sl)+'\nزمان فروش: '+p.holdTxt,'long','ok',s.code,s.sym);
+  else if(k==='tape'&&tp)alertNow('⚡ نوسان‌گیری لحظه‌ای · '+s.sym+' ('+kindLbl(s.kind)+')','خرید الان: '+fa(tp.entry)+' تا '+fa(tp.maxEntry)+'\nفروش: TP1 '+fa(tp.tp1)+' (+'+fa(tp.net1,1)+'٪ خالص) | حد ضرر: '+fa(tp.sl)+'\nزمان خروج: '+tp.exitTime,'long','ok',s.code,s.sym);
+  else if(k==='sell')alertNow('🚨 وقت فروش / خروج پول · '+s.sym,'شدت فشار فروش '+fa(r.sellScore)+' | قیمت '+fa(s.last)+' ('+pct(s.pct)+')','short','bad',s.code,s.sym);
 }
 const prevQ={};
 function watchQueues(){
@@ -1262,96 +1346,120 @@ function renderSignals(){
     const b=mk('button','btnx','تلاش دوباره');b.addEventListener('click',()=>refresh(true));tb.append(b);
     return;
   }
+  const confTxt=sc=>sc>=82?'بسیار بالا':sc>=74?'بالا':sc>=68?'خوب':'ضعیف';
+  const scoped=RES.filter(r=>r.inScope);
+  if(CFG.watchMode==='watch'&&!pick.size){
+    const msg='در حالت «فقط دیده‌بان» هنوز نمادی تیک نزده‌ای؛ از تب تنظیمات ← حالت اسکن، نمادهای دلخواهت را تیک بزن.';
+    $('tapeBadge').textContent='دیده‌بان خالی';$('swingBadge').textContent='دیده‌بان خالی';
+    tb.append(mk('div','chk w','⚠ '+msg));sb.append(mk('div','chk w','⚠ '+msg));
+    return;
+  }
+  const golds=scoped.filter(r=>r.golden);
+  const tapes=scoped.filter(r=>r.tapeValid).sort((a,b)=>b.tapeScore-a.tapeScore);
+  const swings=scoped.filter(r=>r.swingValid).sort((a,b)=>b.swingScore-a.swingScore);
+  const sells=scoped.filter(r=>r.sellValid).sort((a,b)=>b.sellScore-a.sellScore);
 
-  const golds=RES.filter(r=>r.golden);
-  const tapes=RES.filter(r=>r.tapeValid).sort((a,b)=>b.tapeScore-a.tapeScore);
-  const swings=RES.filter(r=>r.swingValid).sort((a,b)=>b.swingScore-a.swingScore);
-  const sells=RES.filter(r=>r.sellValid).sort((a,b)=>b.sellScore-a.sellScore);
-
-  // 🌟 پیشنهاد طلایی
+  // 🌟 پیشنهاد طلایی (بالاترین درجه اطمینان)
   if(golds.length){
     const c=mk('div','card goldCard'),g0=golds[0],p=g0.plan;
-    const ph=mk('div','ph');ph.append(mk('h3','','🌟 پیشنهاد طلایی GOLIX (هم‌جهتی تابلوخوانی و سوئینگ)'),mk('span','badge gold',fa(golds.length)+' موقعیت'));
-    c.append(ph,mk('div','sig gold',g0.S.sym+' ('+kindLbl(g0.S.kind)+') · تابلو '+fa(g0.tapeScore)+' | سوئینگ '+fa(g0.swingScore)));
-    kvAdd(c,'ورود / حداکثر ورود',fa(p.entry)+' تا '+fa(p.maxEntry)+' ('+pct(g0.S.pct)+')','up');
-    kvAdd(c,'حد ضرر (SL) | هدف اول TP1 | TP2',fa(p.sl)+' | '+fa(p.tp1)+' | '+fa(p.tp2));
-    kvAdd(c,'RR خالص (با کارمزد '+fa(p.feePct,2)+'٪) | حجم پیشنهادی',fa(p.rr2,2)+' | '+fa(p.shares)+' عدد ('+fa(p.cost/MTOMAN,1)+' م.ت)','gold');
+    const ph=mk('div','ph');ph.append(mk('h3','','🌟 پیشنهاد طلایی GOLIX (بالاترین اطمینان · هم‌جهتی دو موتور)'),mk('span','badge gold',fa(golds.length)+' موقعیت'));
+    c.append(ph,mk('div','sig gold',g0.S.sym+' ('+kindLbl(g0.S.kind)+') · اطمینان '+confTxt(Math.max(g0.tapeScore,g0.swingScore))+' · مثبت فردا '+fa(g0.tmrScore)+'٪'));
+    kvAdd(c,'✅ الان بخر در قیمت',fa(p.entry)+' تا '+fa(p.maxEntry)+' ('+pct(g0.S.pct)+')','up');
+    kvAdd(c,'🎯 فروش برای سود (خالص)',fa(p.tp1)+' (+'+fa(p.net1,1)+'٪) | هدف دوم '+fa(p.tp2)+' (+'+fa(p.net2,1)+'٪)','up');
+    kvAdd(c,'🛡 حد ضرر (اگر برگشت ببند)',fa(p.sl)+' ('+pct((p.sl/p.entry-1)*100)+')','down');
+    kvAdd(c,'🗓 زمان پیشنهادی فروش',p.holdTxt,'gold');
+    kvAdd(c,'💰 حجم پیشنهادی ('+fa(CFG.risk,1)+'٪ ریسک)',fa(p.shares)+' عدد ≈ '+fa(p.cost/MTOMAN,1)+' م.ت');
     const br=mk('div','btnrow');
     const b1=mk('button','btnx ib','📈 معامله '+g0.S.sym+' در IBTrader');b1.addEventListener('click',()=>openIB(g0.S.sym));
-    const b2=mk('button','btnx','نمودار و ۵ سطر سفارش');b2.addEventListener('click',()=>goDetail(g0.S.code));
-    br.append(b1,b2);c.append(br);gw.append(c);
+    const bBuy=mk('button','btnx','✅ خریدم (پایش خروج)');bBuy.addEventListener('click',()=>buyMyTrade(g0,'gold'));
+    const b2=mk('button','btnx','نمودار و جزئیات');b2.addEventListener('click',()=>goDetail(g0.S.code));
+    br.append(b1,bBuy,b2);c.append(br);gw.append(c);
   }
 
-  // ⚡ موتور ۱: تابلوخوانی لحظه‌ای
+  // ⚡ موتور ۱: نوسان‌گیری لحظه‌ای (صندوق اهرمی / طلا / سهام منتخب)
   $('tapeBadge').className='badge '+(tapes.length?'long':'neutral');
-  $('tapeBadge').textContent=tapes.length?fa(tapes.length)+' شکار فعال':'بدون موقعیت قطعی';
-  const topT=tapes[0]||RES.slice().sort((a,b)=>b.tapeScore-a.tapeScore)[0];
+  $('tapeBadge').textContent=tapes.length?fa(tapes.length)+' سیگنال فعال':'صبر (بدون سیگنال)';
+  const topT=tapes[0]||scoped.slice().sort((a,b)=>b.tapeScore-a.tapeScore)[0];
   if(topT){
-    tb.append(mk('div','sig '+(tapes.length?'long':'neutral'),topT.S.sym+' ('+kindLbl(topT.S.kind)+') · امتیاز تابلو '+fa(topT.tapeScore)+'/۱۰۰'));
-    if(!tapes.length){const bad=topT.TG.filter(g=>!g.ok).map(g=>g.name);tb.append(mk('div','chk w','⚠ رد شده در: '+(bad.join('، ')||'امتیاز زیر '+fa(CFG.minScore))))}
-    kvAdd(tb,'قیمت / شکاف آخرین به پایانی',fa(topT.S.last)+' ('+pct(topT.S.pct)+') | '+pct(topT.S.gapPct),topT.S.gapPct>=0?'up':'down');
-    kvAdd(tb,'قدرت خریدار / سرانه / ورود پول',topT.F?fa(topT.F.power,2)+' | '+fa(topT.F.perBuy/MTOMAN,0)+' م.ت | '+fa(topT.F.net/BTOMAN,1)+' م.ت':'—','up');
-    kvAdd(tb,'تقاضای ۵ سطر / ارزش معاملات',fa(topT.S.obRatio*100,0)+'٪ | '+fa(topT.S.val/BTOMAN,1)+' م.ت');
+    const tp=topT.tapePlan;
+    tb.append(mk('div','sig '+(tapes.length?'long':'neutral'),topT.S.sym+' ('+kindLbl(topT.S.kind)+') · اطمینان '+confTxt(topT.tapeScore)+' ('+fa(topT.tapeScore)+'/۱۰۰)'));
+    if(!tapes.length){
+      const bad=topT.TG.filter(g=>!g.ok).map(g=>g.name);
+      tb.append(mk('div','chk w','⚠ الان نخر — رد شده در: '+(bad.join('، ')||'امتیاز زیر '+fa(CFG.minScore))));
+    }
+    if(tp){
+      kvAdd(tb,'✅ قیمت خرید الان',fa(tp.entry)+' تا '+fa(tp.maxEntry)+' ('+pct(topT.S.pct)+')','up');
+      kvAdd(tb,'🎯 قیمت فروش (سود خالص)',fa(tp.tp1)+' (+'+fa(tp.net1,1)+'٪) | TP2 '+fa(tp.tp2)+' (+'+fa(tp.net2,1)+'٪)','up');
+      kvAdd(tb,'🛡 حد ضرر (SL)',fa(tp.sl)+' ('+pct((tp.sl/tp.entry-1)*100)+')','down');
+      kvAdd(tb,'⏰ کی بفروشم؟',tp.exitTime,'gold');
+      kvAdd(tb,'قدرت خریدار / حجم پیشنهادی',topT.F?fa(topT.F.power,2)+' ('+fa(topT.F.perBuy/MTOMAN,0)+' م.ت) | '+fa(tp.shares)+' عدد':'—');
+    }
     const br=mk('div','btnrow');
     const b1=mk('button','btnx sm ib','📈 IBTrader');b1.addEventListener('click',()=>openIB(topT.S.sym));
+    const bBuy=mk('button','btnx sm','✅ خریدم (پایش خروج)');bBuy.addEventListener('click',()=>buyMyTrade(topT,'tape'));
     const b2=mk('button','btnx sm','جزئیات');b2.addEventListener('click',()=>goDetail(topT.S.code));
-    br.append(b1,b2);tb.append(br);
+    br.append(b1,bBuy,b2);tb.append(br);
     if(tapes.length>1){
       const ml=mk('div','miniList');
       tapes.slice(1,5).forEach(r=>{
         const it=mk('div','mItem');
-        it.append(mk('span','',r.S.sym+' ('+kindLbl(r.S.kind)+') · '+fa(r.S.last)+' ('+pct(r.S.pct)+')'),mk('b','up','امتیاز '+fa(r.tapeScore)+' · قدرت '+fa(r.F?r.F.power:0,2)));
+        it.append(mk('span','',r.S.sym+' ('+kindLbl(r.S.kind)+') · خرید '+fa(r.S.last)+' ← فروش '+fa(r.tapePlan?r.tapePlan.tp1:r.S.last)),mk('b','up',confTxt(r.tapeScore)+' ('+fa(r.tapeScore)+')'));
         it.addEventListener('click',()=>goDetail(r.S.code));ml.append(it);
       });
       tb.append(ml);
     }
   }
 
-  // 🧠 موتور ۲: اسکنر سوئینگ چندلایه
-  const full=RES.filter(r=>!r.tabloOnly);
+  // 🧠 موتور ۲: شکار مثبت فردا و سوئینگ (۱ تا ۵ روز)
+  const full=scoped.filter(r=>!r.tabloOnly);
   $('swingBadge').className='badge '+(swings.length?'long':'neutral');
   $('swingBadge').textContent=swings.length?fa(swings.length)+' سیگنال سوئینگ':full.length?'صبر (بدون سیگنال)':'در حال دریافت تاریخچه...';
   const topS=swings[0]||full.slice().sort((a,b)=>b.swingScore-a.swingScore)[0];
-  if(!topS){sb.append(mk('div','sub','در حال بارگذاری تاریخچه روزانه برای تحلیل ۶ لایه...'));}
+  if(!topS){sb.append(mk('div','sub','در حال بارگذاری تاریخچه روزانه برای محاسبه احتمال مثبت فردا و سطوح فروش...'));}
   else{
     const p=topS.plan;
-    sb.append(mk('div','sig '+(swings.length?'long':'neutral'),topS.S.sym+' ('+kindLbl(topS.S.kind)+') · امتیاز سوئینگ '+fa(topS.swingScore)+'/۱۰۰'));
-    if(!swings.length){const bad=topS.SG.filter(g=>!g.ok).map(g=>g.name);sb.append(mk('div','chk w','⚠ رد شده در: '+(bad.join('، ')||'امتیاز زیر '+fa(CFG.minScore))))}
-    kvAdd(sb,'ورود / حد ضرر SL',fa(p.entry)+' | '+fa(p.sl)+' ('+pct((p.sl/p.entry-1)*100)+')','down');
-    kvAdd(sb,'TP1 | TP2 | RR خالص',fa(p.tp1)+' | '+fa(p.tp2)+' | '+fa(p.rr2,2),'up');
-    kvAdd(sb,'حجم با '+fa(CFG.risk,1)+'٪ ریسک / کارمزد',fa(p.shares)+' عدد ('+fa(p.cost/MTOMAN,1)+' م.ت) | '+fa(p.feePct,2)+'٪');
+    sb.append(mk('div','sig '+(swings.length?'long':'neutral'),topS.S.sym+' ('+kindLbl(topS.S.kind)+') · مثبت فردا '+fa(topS.tmrScore)+'٪ · امتیاز '+fa(topS.swingScore)));
+    if(!swings.length){
+      const bad=topS.SG.filter(g=>!g.ok).map(g=>g.name);
+      sb.append(mk('div','chk w','⚠ الان نخر — رد شده در: '+(bad.join('، ')||'امتیاز زیر '+fa(CFG.minScore))));
+    }
+    kvAdd(sb,'✅ قیمت خرید',fa(p.entry)+' تا '+fa(p.maxEntry)+' ('+pct(topS.S.pct)+')','up');
+    kvAdd(sb,'🎯 قیمت فروش (سود خالص)',fa(p.tp1)+' (+'+fa(p.net1,1)+'٪) | TP2 '+fa(p.tp2)+' (+'+fa(p.net2,1)+'٪)','up');
+    kvAdd(sb,'🛡 حد ضرر (SL)',fa(p.sl)+' ('+pct((p.sl/p.entry-1)*100)+')','down');
+    kvAdd(sb,'🗓 تخمین روزهای نگهداری',p.holdTxt,'gold');
+    kvAdd(sb,'💰 حجم پیشنهادی / کارمزد',fa(p.shares)+' عدد ('+fa(p.cost/MTOMAN,1)+' م.ت) | '+fa(p.feePct,2)+'٪');
     topS.reasons.slice(0,3).forEach(t=>sb.append(mk('div','chk g','✓ '+t)));
     const br=mk('div','btnrow');
     const b1=mk('button','btnx sm ib','📈 IBTrader');b1.addEventListener('click',()=>openIB(topS.S.sym));
+    const bBuy=mk('button','btnx sm','✅ خریدم (پایش خروج)');bBuy.addEventListener('click',()=>buyMyTrade(topS,'swing'));
     const b2=mk('button','btnx sm','نمودار و لایه‌ها');b2.addEventListener('click',()=>goDetail(topS.S.code));
-    br.append(b1,b2);sb.append(br);
+    br.append(b1,bBuy,b2);sb.append(br);
     if(swings.length>1){
       const ml=mk('div','miniList');
       swings.slice(1,5).forEach(r=>{
         const it=mk('div','mItem');
-        it.append(mk('span','',r.S.sym+' ('+kindLbl(r.S.kind)+') · ورود '+fa(r.plan.entry)),mk('b','up','امتیاز '+fa(r.swingScore)+' · RR '+fa(r.plan.rr2,2)));
+        it.append(mk('span','',r.S.sym+' ('+kindLbl(r.S.kind)+') · مثبت فردا '+fa(r.tmrScore)+'٪ · '+fa(r.plan.d1)+' تا '+fa(r.plan.d2)+' روز'),mk('b','up','TP1 '+fa(r.plan.tp1)+' (+'+fa(r.plan.net1,1)+'٪)'));
         it.addEventListener('click',()=>goDetail(r.S.code));ml.append(it);
       });
       sb.append(ml);
     }
   }
 
-  // 🚨 رادار فروش/خروج
+  // 🚨 رادار فروش و هشدار خروج
   $('sellBadge').className='badge '+(sells.length?'short':'neutral');
   $('sellBadge').textContent=fa(sells.length)+' هشدار فروش';
-  if(!sells.length){eb.append(mk('div','sub','نمادی با تایید هم‌زمان خروج پول سنگین و شکست ساختار دیده نشد.'));}
+  if(!sells.length){eb.append(mk('div','sub','موردی با خروج پول سنگین در نمادهای فعال دیده نشد.'));}
   else{
     const ml=mk('div','miniList');
     sells.slice(0,6).forEach(r=>{
       const it=mk('div','mItem');
       const inWatch=pick.has(r.S.code)?' ★':'';
-      it.append(mk('span','',r.S.sym+inWatch+' · '+fa(r.S.last)+' ('+pct(r.S.pct)+') | شکاف '+pct(r.S.gapPct)),mk('b','down','فشار فروش '+fa(r.sellScore)+' · قدرت '+fa(r.F?r.F.power:0,2)));
+      it.append(mk('span','',r.S.sym+inWatch+' · '+fa(r.S.last)+' ('+pct(r.S.pct)+') | شکاف '+pct(r.S.gapPct)),mk('b','down','خروج پول '+fa(r.sellScore)+' · قدرت '+fa(r.F?r.F.power:0,2)));
       it.addEventListener('click',()=>goDetail(r.S.code));ml.append(it);
     });
     eb.append(ml);
   }
 }
-
 function renderTable(){
   const tb=$('tb'),q=normFa($('q').value),cat=$('cat').value,f=$('flt').value;tb.replaceChildren();
   let list=RES.slice();
