@@ -1,0 +1,17 @@
+{
+  "name": "GOLIX · ترمینال نوسان‌گیری بورس ایران",
+  "short_name": "GOLIX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
